@@ -22,6 +22,6 @@ function findLongestWord(text) {
 const text = 'JavaScript es un lenguaje de programación increíble para aprender.';
 console.log(findLongestWord(text)); // "programación"
 
-console.log(findLongestWord('Hola mundo')); // "Hola" (si empatan, se queda la primera)
+console.log(findLongestWord('sol y mar')); // "sol" (si empatan, se queda la primera)
 console.log(findLongestWord('El murciélago comía extraordinariamente rápido.')); // "extraordinariamente"
 console.log(findLongestWord('')); // "" (texto vacío)
